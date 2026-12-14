@@ -1,6 +1,12 @@
 __pycache__/
 *.pyc
 .env
+.venv/
+venv/
+.pytest_cache/
+.DS_Store
+# user resumes must never be committed (the sample resume is the only exception)
 *.pdf
+!samples/sample_resume.pdf
 resumes/
 *.db
